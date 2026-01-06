@@ -1,0 +1,25 @@
+{
+  "name": "@arkyn/cleanup",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Arkyn | Lucas Gonçalves",
+  "description": "Logging cleanup.",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@arkyn/server": "^3.0.1-beta.98",
+    "@arkyn/shared": "^3.0.1-beta.98",
+    "hono": "^4.11.3",
+    "kafkajs": "^2.2.4",
+    "node-cron": "^4.2.1",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.3"
+  }
+}

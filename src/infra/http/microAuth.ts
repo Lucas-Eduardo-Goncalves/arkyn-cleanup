@@ -1,0 +1,10 @@
+import { ApiService } from "@arkyn/server";
+import { environmentVariables } from "../../main/config/environmentVariables";
+
+const microStore = new ApiService({
+  baseUrl: environmentVariables.MICRO_STORE_URL,
+  baseToken: environmentVariables.MICRO_STORE_TOKEN,
+  enableDebug: process.env.NODE_ENV === "development",
+});
+
+export { microStore };
